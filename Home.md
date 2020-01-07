@@ -1,0 +1,2 @@
+Cerke-Onlineのウィキへようこそ。
+Cerke-Onlineは机戦のためのデスクトップアプリケーションです。
