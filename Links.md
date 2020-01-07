@@ -11,6 +11,7 @@
 [日本机戦連盟公式Twitter](https://twitter.com/cet2kaik)  
 
 ## cerke関連リンク集
+日本机戦連盟公式Twitter、東島通商語のルールの原本（？）、英語版ルール、関連アプリケーション、関連サイトへのリンク。  
 [cerke関連リンク集](https://sozysozbot.github.io/cerke/)  
 
 ## 机戦のルール
@@ -32,12 +33,18 @@
 [机戦のルール考察](https://sozysozbot.github.io/cerke/hia1.html)
 
 # 言語・世界
-## 悠里世界
+公式ページへのリンク＋特に机戦に関連する記事など。  
+## 悠里世界全般
 ### 公式ページ 
-特に机戦に関連する記事など。  
-[悠里包括Wiki/悠里とは](http://www.jurliyuuri.info/wiki/悠里)
 [悠里包括Wiki](http://www.jurliyuuri.info/wiki/メインページ)  
-[悠里包括Wiki/机戦](http://www.jurliyuuri.info/wiki/机戦)  
-[悠里包括Wiki/燐帝字母](http://www.jurliyuuri.info/wiki/燐帝字母)  
+[悠里公式サイト](https://sites.google.com/site/jurliyuuri/)  
+[悠里データベース](https://cse.google.co.jp/cse?cx=008622618487742587478:g-fpeuc08w8)  
+[悠里蔵書](https://sites.google.com/site/jurlibooks/)
 [悠里公式Twitter](https://twitter.com/jclaws_pr)  
 [悠里公式Github](https://github.com/jurliyuuri)  
+### 関連記事
+[悠里包括Wiki/悠里とは](http://www.jurliyuuri.info/wiki/悠里)
+[悠里包括Wiki/机戦](http://www.jurliyuuri.info/wiki/机戦)  
+[悠里包括Wiki/燐帝字母](http://www.jurliyuuri.info/wiki/燐帝字母)  
+### その他
+[タヌキペディア/悠里](https://tanukipedia.miraheze.org/wiki/悠里_(創作界隈))
