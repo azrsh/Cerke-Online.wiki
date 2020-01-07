@@ -94,3 +94,13 @@ namespace PascalExampleNameSpace { }
 ```
 event ExampleEventHandler PascalCaseExampleEvent;
 ```
+
+
+# 単語
+変数、ユーザー定義型などの命名に使用する単語についてのガイドライン。
+## 現状
+英語、リパライン語のラテン転写が入り混じっている。  
+用途の基準は特にない。
+## 今後の方針
+英語版官定ルールのpdfを参考に、一部を除き英語に置き換える。
+ただし、駒の名前を置き換えるかに関しては別途検討する。
