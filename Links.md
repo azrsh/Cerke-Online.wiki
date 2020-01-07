@@ -47,4 +47,11 @@
 [悠里包括Wiki/机戦](http://www.jurliyuuri.info/wiki/机戦)  
 [悠里包括Wiki/燐帝字母](http://www.jurliyuuri.info/wiki/燐帝字母)  
 ### その他
-[タヌキペディア/悠里](https://tanukipedia.miraheze.org/wiki/悠里_(創作界隈))
+[タヌキペディア/悠里](https://tanukipedia.miraheze.org/wiki/悠里_(創作界隈))  
+[Undeerl](https://w.atwiki.jp/undeerl/pages/194.html)
+## アイル共和国
+### 公式ページ
+[越准書房](https://sites.google.com/site/syxobo/home?authuser=0)  
+### 関連記事
+[越准書房/アイル共和国](https://sites.google.com/site/syxobo/airu-gong-he-guo-wen-hua-ting?authuser=0)  
+[越准書房/机戦](https://sites.google.com/site/syxobo/机戦パイグ将棋?authuser=0)
