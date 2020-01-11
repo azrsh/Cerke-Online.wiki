@@ -2,7 +2,7 @@
 
 # 未実装
 + [ローカライズ（日、英、理、牌）](Implementation-of-Localization)
-+ [オンライン対戦](Implementation-of-Online-Battle)
++ [オンライン対戦](../issues/23)
 + [棋譜の取り込み/出力](../issues/12)
 + [机戦エンジンとUIの分離](Separation-of-UI-an-Logic)
 + [スマホ向けUIの追加](Implementation-of-Smart-Phone-UI)
