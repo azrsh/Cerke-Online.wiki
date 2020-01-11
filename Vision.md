@@ -1,7 +1,7 @@
 めどは立ってないけど将来的に追加したい機能とかやりたいこととか。  
 
 # 未実装
-+ [ローカライズ（日、英、理、牌）](Implementation-of-Localization)
++ [ローカライズ（日、英、理、牌）](../issues/24)
 + [オンライン対戦](../issues/23)
 + [棋譜の取り込み/出力](../issues/12)
 + [机戦エンジンとUIの分離](Separation-of-UI-an-Logic)
