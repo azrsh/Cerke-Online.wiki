@@ -25,7 +25,7 @@
 ### 変数・引数
 キャメルケース。
 
-```
+```csharp
 var camelCaseExampleVariable = 0;
 void ExamleMethod(int camelCaseExampleArgument) { }
 ```
@@ -33,13 +33,13 @@ void ExamleMethod(int camelCaseExampleArgument) { }
 ### 定数
 + メンバ定数はキャメルケース。最初の単語以外の各単語の頭文字を大文字、ほかを小文字とする。
 
-```
+```csharp
 readonly int camelCaseExampleReadOnly = 0;
 ```
 
 + 静的な定数はパスカルケース。全ての単語の頭文字を大文字、それ以外を小文字とする。
 
-```
+```csharp
 const int PascalCaseExampleConstant = 0;
 static readonly int PascalCaseExampleReadOnly = 0;
 ```
@@ -49,7 +49,7 @@ static readonly int PascalCaseExampleReadOnly = 0;
 また、ジェネリックにおける型引数名にも適用する。
 なおinterfaceについては名前の最初に必ずI（interfaceのI）をつける。
 
-```
+```csharp
 class PascalCaseExampleClass { }
 interface IPascalCaseExample { }
 struct PascalCaseExampleStruct { }
@@ -60,7 +60,7 @@ class PascalCaseExampleGenericClass<PascalCaseType> { }
 ### 列挙子
 パスカルケース。
 
-```
+```csharp
 enum ExampleEnum
 {
     PascalExampleEnumElement1, PascalExampleEnumElement2, PascalExampleEnumElement3
@@ -70,28 +70,28 @@ enum ExampleEnum
 ### メソッド
 パスカルケース。
 
-```
+```csharp
 void PascalCaseExampleMethod() { }
 ```
 
 ### プロパティ
 パスカルケース。
 
-```
+```csharp
 int PacalExampleProperty { get; set; }
 ```
 
 ### 名前空間
 パスカルケース。
 
-```
+```csharp
 namespace PascalExampleNameSpace { }
 ```
 
 ### イベント
 パスカルケース。ただしUniRxを導入しているためほぼ使用していない。
 
-```
+```csharp
 event ExampleEventHandler PascalCaseExampleEvent;
 ```
 
