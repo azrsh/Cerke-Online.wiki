@@ -4,10 +4,10 @@
 + [ローカライズ（日、英、理、牌）](../issues/24)
 + [オンライン対戦](../issues/23)
 + [棋譜の取り込み/出力](../issues/12)
-+ [机戦エンジンとUIの分離](Separation-of-UI-an-Logic)
-+ [スマホ向けUIの追加](Implementation-of-Smart-Phone-UI)
-+ [UIのデザインの改善](Improvement-of-UI-Design)
-+ [音楽を含む演出の追加](Improvement-of-Effects)
++ [机戦エンジンとUIの分離]()
++ [スマホ向けUIの追加]()
++ [UIのデザインの改善]()
++ [音楽を含む演出の追加]()
 
 # 実装済み
 なし
