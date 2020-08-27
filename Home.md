@@ -19,3 +19,4 @@
 ## Cerke-Online-Server
 Cerke-Onlineのサーバーサイドのソースのリポジトリ。  
 [Cerke-Online-Server](https://github.com/azarashi2931/Cerke-Online-Server)
+※一旦全て破棄して作り直す予定
